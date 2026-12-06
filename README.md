@@ -1,8 +1,7 @@
 # Smart City Energy Consumption Prediction Using Machine Learning
 
-**Course:** CS 746 PDS, Wichita State University
 **Author:** Rakesh Ramavadh Yadav (c682u699)
-**Instructor:** Dr. Shruti Kshirsagar
+
 
 ## Overview
 This project predicts the **hourly electricity consumption (kWh) of buildings** from time features, weather
